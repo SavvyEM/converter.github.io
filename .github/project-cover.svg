@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+<title>Currency Converter — JavaScript · Fetch API · HTML · CSS</title>
+<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#101827"/><stop offset="1" stop-color="#152c3f"/></linearGradient><linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="28" y1="0" x2="294" y2="221"><stop stop-color="#64ebc9"/><stop offset="1" stop-color="#849dff"/></linearGradient></defs>
+<rect width="1200" height="280" rx="22" fill="url(#bg)"/>
+<g font-family="Verdana,Arial,sans-serif"><text x="59" y="77" font-size="24" letter-spacing="5" fill="#64ebc9">SAVVYEM</text><text x="55" y="157" font-size="62" font-weight="700" letter-spacing="-2" fill="#f4f7ff">Currency Converter</text><text x="59" y="218" font-size="26" fill="#c1d1e7">JavaScript · Fetch API · HTML · CSS</text></g>
+<g transform="translate(808 23)" color="#64ebc9" fill="none" stroke="url(#ink)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M39 85Q150 -23 289 70l-37 5m37 -5l-9 -35 M291 149Q180 257 41 164l37 -5m-37 5l9 35"/><circle cx="112" cy="117" r="43"/><circle cx="218" cy="117" r="43"/><text x="112" y="132" font-family="Arial" font-size="44" text-anchor="middle" fill="currentColor" stroke="none">$<tspan x="218">€</tspan></text></g></svg>
